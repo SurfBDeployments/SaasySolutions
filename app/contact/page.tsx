@@ -93,9 +93,9 @@ export function MediaCard3() {
 export function ResponsiveGrid() {
   return (
     <Box sx={{ flexGrow: 1 }}>
-      <Grid container spacing={{ xs: 2, md: 3 }} columns={{ xs: 4, sm: 8, md: 12 }}>
+      <Grid container spacing={{ xs: 2, md: 3 }}>
         {[MediaCard, MediaCard2, MediaCard3].map((Component, index) => (
-          <Grid key={index} size={{ xs: 2, sm: 4, md: 4 }}>
+          <Grid key={index} size={{ xs: 12, sm: 6, md: 4, lg: 3 }}>
             <Component />
           </Grid>
         ))}
@@ -111,7 +111,7 @@ export default function Home() {
     <>
       <ResponsiveAppBar />
       <article>
-      <div className="max-w-7xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className='maincontent'>
             <h1 className="max-w-m text-4xl font-semibold">Contact Us</h1>
             <h3 className="max-w-m text-2xl font-condensed-light leading-relaxed" style={{ marginBottom: '20px' }}>The people behind the magic.
@@ -126,7 +126,7 @@ export default function Home() {
 
         </div>
       </article>
-          <Footer />
+      <Footer />
     </>
 
   );

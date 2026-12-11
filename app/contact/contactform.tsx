@@ -48,7 +48,7 @@ const ContactForm = () => {
             <input id="lastName" name="lastName" type="text" placeholder="Smith" onChange={handleChange} /></span>
           <span style={{ width: '100%', display: 'inline-block' }}>
             <label htmlFor="email">Email address</label><br />
-            <input id="email" name="email" type="email" placeholder="jane@example.com" onChange={handleChange} style={{ width: '375px' }} />
+            <input id="email" name="email" type="email" placeholder="jane@example.com" onChange={handleChange} />
           </span>
           <span style={{ width: '25%', display: 'inline-block' }}>
             <label htmlFor="subject">Subject</label><br /></span>
@@ -67,7 +67,7 @@ const ContactForm = () => {
 
           <span style={{ width: '50%', display: 'inline-block' }}>
             <label htmlFor="message">Message </label><br />
-            <textarea id="message" name="message" placeholder="Tell us how we can help..." rows={5} cols={47} onChange={handleChange} />
+            <textarea id="message" name="message" placeholder="Tell us how we can help..." rows={5} cols={37} onChange={handleChange} />
 
           </span><br />
           <Button onClick={handleSubmit} variant="contained" color="primary">Send message</Button>
