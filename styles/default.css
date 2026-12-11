@@ -912,7 +912,7 @@ header {
 
 .logo-header {
   background-color: #ffffff;
-  margin: 0 auto;
+  margin: auto;
   padding: 1.25em;
   max-width: 1600px;
   font-size: 2em;
@@ -920,9 +920,10 @@ header {
 }
 
 .maincontent {
-  margin: 0 auto;
-  padding: 10px;
+  margin: auto;
+  padding: 15px;
   max-width: 1600px;
+  overflow-x: hidden;
 }
 
 .contactmaincontent {
