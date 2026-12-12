@@ -18,17 +18,17 @@ import ContactForm from './contactform';
 
 export function MediaCard() {
   return (
-    <Card sx={{ maxWidth: 400 }}>
+    <Card sx={{ maxWidth: 500, height: 425 }}>
       <CardMedia
         sx={{ height: 250 }}
         image="/techphoto3.png"
         title="John - Sales Rep"
       />
       <CardContent>
-        <Typography gutterBottom variant="h5" component="div">
+        <Typography gutterBottom variant="h6" component="div" sx={{ fontSize: '1.125rem' }}>
           John - Business Development
         </Typography>
-        <Typography variant="body2" sx={{ color: 'text.secondary' }}>
+        <Typography variant="body1" sx={{ color: 'text.secondary' }}>
           Contact John for your Sales and Business needs at SaaSy.
         </Typography>
         <CardActions>
@@ -43,17 +43,17 @@ export function MediaCard() {
 }
 export function MediaCard2() {
   return (
-    <Card sx={{ maxWidth: 400 }}>
+    <Card sx={{ maxWidth: 500, height: 425 }}>
       <CardMedia
         sx={{ height: 250 }}
         image="/techphoto2.png"
         title=" Robin - Account Support"
       />
       <CardContent>
-        <Typography gutterBottom variant="h5" component="div">
+        <Typography gutterBottom variant="h6" component="div" sx={{ fontSize: '1.125rem' }}>
           Robin - Account Support
         </Typography>
-        <Typography variant="body2" sx={{ color: 'text.secondary' }}>
+        <Typography variant="body1" sx={{ color: 'text.secondary' }}>
           Contact Robin for your Accounts and Pricing needs at SaaSy.
         </Typography>
         <CardActions>
@@ -67,18 +67,18 @@ export function MediaCard2() {
 }
 export function MediaCard3() {
   return (
-    <Card sx={{ maxWidth: 400 }}>
+    <Card sx={{ maxWidth: 500, height: 425 }}>
       <CardMedia
         sx={{ height: 250 }}
         image="/techphoto1.png"
         title="Bob - Customer Service"
       />
       <CardContent>
-        <Typography gutterBottom variant="h5" component="div">
-          Bob
+        <Typography gutterBottom variant="h6" component="div" sx={{ fontSize: '1.125rem' }}>
+          Bob - Tech Support
         </Typography>
-        <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-          Contact Bob for any Technical Issues you may have with your products at SaaSy.
+        <Typography variant="body1" sx={{ color: 'text.secondary' }}>
+          Contact Bob for any Technical Issues you may have at SaaSy.
         </Typography>
         <CardActions>
           <Button size="small" variant="outlined">Open a Support Ticket</Button>
@@ -92,7 +92,7 @@ export function MediaCard3() {
 
 export function ResponsiveGrid() {
   return (
-    <Box sx={{ flexGrow: 1 }}>
+    <Box sx={{ flexGrow: 1, alignContent: 'center', alignItems: 'center' }}>
       <Grid container spacing={{ xs: 2, md: 3 }}>
         {[MediaCard, MediaCard2, MediaCard3].map((Component, index) => (
           <Grid key={index} size={{ xs: 12, sm: 6, md: 4, lg: 3 }}>
