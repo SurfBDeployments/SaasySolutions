@@ -22,7 +22,7 @@ export function Customer() {
   return (
     <Card sx={{ ...valueCardBaseSx, backgroundColor: '#1976d2' }}>
       <CardContent>
-        <Typography gutterBottom variant="h5" component="div">
+        <Typography gutterBottom variant="h6" component="div" sx={{ fontWeight: '600' }}>
           Customer Focused
         </Typography>
         <Typography variant="body2" sx={{ color: '#fff', fontSize: '1rem' }}>
@@ -37,7 +37,7 @@ export function Results() {
   return (
     <Card sx={{ ...valueCardBaseSx, backgroundColor: '#414756' }}>
       <CardContent>
-        <Typography gutterBottom variant="h5" component="div">
+        <Typography gutterBottom variant="h6" component="div" sx={{ fontWeight: '600' }}>
           Results-Driven
         </Typography>
         <Typography variant="body2" sx={{ color: '#fff', fontSize: '1rem' }}>
@@ -52,7 +52,7 @@ export function Ownership() {
   return (
     <Card sx={{ ...valueCardBaseSx, backgroundColor: '#046531' }}>
       <CardContent>
-        <Typography gutterBottom variant="h5" component="div">
+        <Typography gutterBottom variant="h6" component="div" sx={{ fontWeight: '600' }}>
           Ownership
         </Typography>
         <Typography variant="body2" sx={{ color: '#fff', fontSize: '1rem' }}>
@@ -67,7 +67,7 @@ export function Revenue() {
   return (
     <Card sx={{ ...valueCardBaseSx, backgroundColor: '#c94669' }}>
       <CardContent>
-        <Typography gutterBottom variant="h5" component="div">
+        <Typography gutterBottom variant="h6" component="div" sx={{ fontWeight: '600' }}>
           Growth and Revenue Focused
         </Typography>
         <Typography variant="body2" sx={{ color: '#fff', fontSize: '1rem' }}>
@@ -217,9 +217,9 @@ export default function Home() {
         <div className="max-w-7xl mx-auto">
           <div className="maincontent">
             <h1 className="max-w-m text-4xl font-semibold">About SaaSy</h1>
-            <h3 className="max-w-m text-2xl font-condensed-light leading-relaxed" style={{ marginBottom: '20px' }}>
+            <p className="max-w-m text-2xl font-condensed-light leading-relaxed" style={{ marginBottom: '20px' }}>
               At SaaSy Solutions, we believe everyone can make successful data-driven decisions. SaaSy is a premier sales and marketing partner dedicated to scaling B2B software organizations. They just need the right tools and the right people. Our mission is to break down the barriers in data analytics and make it accessible to all, regardless of technical background or role. We help businesses connect to their users with their data.
-            </h3>
+            </p>
 
             <AboutGrid />
             <h2 className="max-w-m text-4xl font-semibold" style={{ marginTop: '20px' }}>Meet the Team</h2>

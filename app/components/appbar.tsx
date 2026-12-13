@@ -9,7 +9,7 @@ import Typography from '@mui/material/Typography';
 import Menu from '@mui/material/Menu';
 import MenuIcon from '@mui/icons-material/Menu';
 import Container from '@mui/material/Container';
-import Avatar from '@mui/material/Avatar';
+
 import Button from '@mui/material/Button';
 import Tooltip from '@mui/material/Tooltip';
 import MenuItem from '@mui/material/MenuItem';
@@ -19,10 +19,12 @@ import Link from 'next/link';
 import Image from 'next/image';
 
 const pages = [
-  { name: 'Home', href: '/' },
+
   { name: 'About', href: '/about' },
   { name: 'Products', href: '/products' },
-  { name: 'Contact', href: '/contact' }
+  { name: 'Contact', href: '/contact' },
+
+
 ];
 
 const productCategories = [
@@ -31,7 +33,7 @@ const productCategories = [
   { name: 'Weather', href: '/products/weather' }
 ];
 
-const settings = ['Profile', 'Account', 'Dashboard', 'Logout'];
+const settings = ['Profile', 'Account', 'Logout'];
 
 function ResponsiveAppBar() {
   const [anchorElNav, setAnchorElNav] = React.useState<null | HTMLElement>(null);
@@ -72,12 +74,12 @@ function ResponsiveAppBar() {
           <Box
             component={Link}
             href="/"
-            sx={{ display: { xs: 'none', md: 'flex' }, alignItems: 'center', mr: 1 }}
+            sx={{ display: { xs: 'none', md: 'flex' }, alignItems: 'center', mr: 1, }}
           >
             <Image src="/sassylogoicon.png" alt="SaaSY logo" width={50} height={50} />
           </Box>
           <Typography
-            variant="h6"
+            variant="h5"
             noWrap
             component={Link}
             href="/"
@@ -94,7 +96,38 @@ function ResponsiveAppBar() {
             SaaSy Solutions
           </Typography>
 
-          {/* ── MOBILE: Hamburger on the left ── */}
+
+
+          {/* ── MOBILE: Logo ── */}
+          <Box
+            component={Link}
+            href="/"
+            sx={{
+              display: { xs: 'flex', md: 'none' },
+              flexGrow: 1,
+              justifyContent: 'left',
+              alignItems: 'center',
+            }}
+          >
+            <Image src="/sassylogoicon.png" alt="SaaSY logo" width={50} height={50} />
+            <Typography
+              variant="h6"
+              noWrap
+              sx={{
+                ml: 1,
+                fontFamily: 'Helvetica',
+                fontWeight: 700,
+                letterSpacing: '.3rem',
+                color: '#ffffff',
+                textDecoration: 'none',
+                justifyContent: '',
+                alignItems: 'center',
+              }}
+            >
+              SaaSy
+            </Typography>
+          </Box>
+          {/* ── MOBILE: Hamburger on the right ── */}
           <Box sx={{ display: { xs: 'flex', md: 'none' } }}>
             <IconButton
               size="large"
@@ -160,39 +193,20 @@ function ResponsiveAppBar() {
                   </Box>
                 );
               })}
+              <MenuItem onClick={handleOpenUserMenu}>
+                <Typography sx={{ textAlign: 'center' }}>Sign In</Typography>
+              </MenuItem>
             </Menu>
           </Box>
-
-          {/* ── MOBILE: Logo centered ── */}
+          {/* ── DESKTOP: Nav links ── */}
           <Box
-            component={Link}
-            href="/"
             sx={{
-              display: { xs: 'flex', md: 'none' },
-              flexGrow: 1,
+              flexGrow: 0,
+              ml: 'auto',
+              display: { xs: 'none', md: 'flex', cursor: 'pointer' },
               justifyContent: 'center',
-              alignItems: 'center',
             }}
           >
-            <Image src="/sassylogoicon.png" alt="SaaSY logo" width={50} height={50} />
-            <Typography
-              variant="h5"
-              noWrap
-              sx={{
-                ml: 1,
-                fontFamily: 'Helvetica',
-                fontWeight: 700,
-                letterSpacing: '.3rem',
-                color: '#ffffff',
-                textDecoration: 'none',
-              }}
-            >
-              SaaSy Solutions
-            </Typography>
-          </Box>
-
-          {/* ── DESKTOP: Nav links ── */}
-          <Box sx={{ flexGrow: 1, display: { xs: 'none', md: 'flex', cursor: 'pointer' } }}>
             {pages.map((page) => {
               const isProducts = page.name === 'Products';
 
@@ -229,11 +243,11 @@ function ResponsiveAppBar() {
                         onClose={handleCloseProductsMenu}
                         anchorOrigin={{
                           vertical: 'bottom',
-                          horizontal: 'left',
+                          horizontal: 'right',
                         }}
                         transformOrigin={{
                           vertical: 'top',
-                          horizontal: 'left',
+                          horizontal: 'right',
                         }}
                       >
                         {productCategories.map((category) => (
@@ -256,11 +270,18 @@ function ResponsiveAppBar() {
           </Box>
 
           {/* ── Avatar / user menu (both views) ── */}
-          <Box sx={{ flexGrow: 0 }}>
+          <Box sx={{ flexGrow: 0, fontWeight: 'bold' }}>
             <Tooltip title="Open settings">
-              <IconButton onClick={handleOpenUserMenu} sx={{ p: 0 }}>
-                <Avatar alt="Brian M" />
-              </IconButton>
+              <Button
+                color="inherit"
+                onClick={handleOpenUserMenu}
+                aria-controls={anchorElUser ? 'menu-appbar-user' : undefined}
+                aria-haspopup="true"
+                aria-expanded={Boolean(anchorElUser)}
+                sx={{ display: { xs: 'none', md: 'inline-flex', fontWeight: 'bold' } }}
+              >
+                Sign In
+              </Button>
             </Tooltip>
             <Menu
               sx={{ mt: '45px' }}
