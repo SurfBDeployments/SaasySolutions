@@ -464,6 +464,21 @@ body {
   align-items: center;
 }
 
+.chatsubtext {
+  font-size: .875rem;
+  color: #ffffff;
+}
+
+.chatdisclaimer {
+  font-size: .875rem;
+  color: #606c80;
+}
+
+.agenttext {
+  font-size: .875rem;
+  color: #606c80;
+}
+
 @media (max-width: 700px) {
   .ss-about-layout {
     grid-template-columns: 1fr;
@@ -1008,14 +1023,30 @@ label {
 
 }
 
-button,
+
 button:focus {
   display: flex;
-  height: 100%;
   width: auto;
+  height: fit-content;
+  padding: 5px 10px !important;
+  border: 1px solid #999;
+}
+
+button {
+  display: flex;
+  width: auto;
+  height: fit-content;
   padding: 5px 10px !important;
   border: 1px solid #999;
 
+}
+
+button#close {
+  display: flex;
+  width: auto;
+  height: fit-content;
+  padding: 5px 10px !important;
+  border: none !important;
 
 }
 
