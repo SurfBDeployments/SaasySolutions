@@ -91,7 +91,7 @@ export default function SaaSyChatWidget() {
                 ))}
 
                 {isLimitReached && (
-                    <div className="rounded-xl border border-amber-200 bg-amber-50 p-3 text-amber-900">
+                    <div className="rounded-xl border border-amber-200 bg-amber-50 p-3 text-amber-900" style={{ padding: '10px', margin: '10px' }}>
                         <div className="flex items-center gap-1.5 font-semibold">
                             <Clock className="h-4 w-4 shrink-0" />
                             Message limit reached
@@ -102,6 +102,7 @@ export default function SaaSyChatWidget() {
                         <a
                             href="/products"
                             className="mt-2 inline-block rounded-lg border border-slate-800 bg-white px-3 py-1.5 text-xs font-medium text-slate-900 hover:bg-slate-50"
+                            style={{ padding: '8px', margin: '5px' }}
                         >
                             Browse products
                         </a>

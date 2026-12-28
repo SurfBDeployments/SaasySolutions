@@ -20,4 +20,4 @@ export async function POST(req: Request) {
     console.error('CHAT API ERROR:', err);
     return new Response(String(err), { status: 500 });
   }
-}
+} 
