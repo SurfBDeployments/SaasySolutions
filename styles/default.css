@@ -479,10 +479,20 @@ body {
   color: #606c80;
 }
 
+
+
 @media (max-width: 700px) {
   .ss-about-layout {
     grid-template-columns: 1fr;
     gap: 2rem;
+  }
+
+  .mobilechat {
+    width: 100% !important;
+    height: 100% !important;
+    position: revert-rule;
+    top: 0px;
+    left: 0px;
   }
 }
 

@@ -37,7 +37,7 @@ export default function SaaSyChatWidget() {
     }
 
     return (
-        <div className="fixed bottom-6 right-6 z-50 flex h-125 w-90 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl">
+        <div className="fixed bottom-6 right-6 z-50 flex h-125 w-90 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl mobilechat">
             {/* Header */}
             <div className="flex items-start justify-between bg-slate-800 px-4 py-3 text-white">
                 <div style={{ padding: '20px' }}>

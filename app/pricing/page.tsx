@@ -58,7 +58,7 @@ export default function Pricing() {
                       </Typography>
                       <Typography variant="h4" component="p">
                         {plan.monthly}
-                        <Typography component="span" sx={{ color: 'text.secondary', transform: 'scale(0.8)' }}> / month</Typography>
+                        <Typography component="span" sx={{ color: 'text.secondary' }}> / month</Typography>
                       </Typography>
                       <Typography sx={{ color: 'text.secondary', mb: 3 }}>
                         or {plan.yearly} / year
