@@ -360,7 +360,7 @@ export default function Home() {
                 <Users size={22} color="#0e7490" style={{ flexShrink: 0, marginTop: 2 }} />
                 <Box>
                   <Typography variant="subtitle1" sx={{ fontWeight: 600 }}>
-                    Didn't get your question answered in chat?
+                    Didn&apos;t get your question answered in chat?
                   </Typography>
                   <Typography variant="body2" sx={{ color: 'text.secondary' }}>
                     Browse the team directory below to find a representative for tier scoping,
