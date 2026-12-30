@@ -3,7 +3,7 @@
 import ResponsiveAppBar from '../components/appbar';
 import Footer from '../components/footer';
 import '../../styles/default.css';
-import { RouteTabs, type NavTabItem } from '../components/route-tabs';
+
 import NavBar from '../components/newsnav';
 import Paper from '@mui/material/Paper';
 import Box from '@mui/material/Box';
@@ -65,6 +65,7 @@ export default function NewsOldClient({ data }: NewsClientProps) {
       <article>
         <div className="max-w-7xl mx-auto">
           <div className="maincontent">
+            <p className="eyebrow">Products</p>
             <h1
               className="max-w-m text-4xl font-semibold leading-10 tracking-wider text-black dark:text-cyan-800"
               style={{ textAlign: 'left' }}
@@ -83,15 +84,7 @@ export default function NewsOldClient({ data }: NewsClientProps) {
               <Link href="/products/weather">Weather APIs</Link> for demand context.
             </Typography>
 
-            <Box
-              sx={{
-                display: 'flex',
-                flexWrap: 'wrap',
-                alignItems: 'center',
-                gap: 2,
-                mb: 3,
-              }}
-            >
+            <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 2, mb: 5 }}>
               <Button
                 component={Link}
                 href="/pricing?tab=contextual-intelligence&plan=api-pro"

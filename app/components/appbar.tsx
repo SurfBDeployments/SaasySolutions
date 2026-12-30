@@ -29,9 +29,9 @@ const pages = [
 ];
 
 const productCategories = [
-  { name: 'Saas Solutions', href: '/products' },
+  { name: 'SaaS Solutions', href: '/products' },
   { name: 'Contextual Intelligence', href: '/news' },
-  { name: 'Weather', href: '/products/weather' }
+  { name: 'Agency Services', href: '/products/services' }
 ];
 
 const settings = ['Profile', 'Account', 'Logout'];

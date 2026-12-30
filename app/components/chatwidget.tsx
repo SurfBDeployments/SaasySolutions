@@ -134,8 +134,8 @@ export default function SaaSyChatWidget() {
                         onChange={(e) => setInput(e.target.value)}
                         disabled={isLimitReached}
                         placeholder={isLimitReached ? 'Chat paused for now' : 'Ask about our products'}
-                        className="flex-1 rounded-sm border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none focus:border-blue-500 disabled:bg-slate-100"
-                        style={{ height: 'fit-content' }}
+                        className="flex-1 rounded-sm border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none focus:border-blue-500 bg-slate disabled:bg-slate-100"
+                        style={{ height: 'fit-content', backgroundColor: '#ffffff' }}
                     />
                     {isLoading ? (
                         <button

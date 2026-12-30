@@ -5,6 +5,7 @@ import ResponsiveAppBar from '../components/appbar';
 import { RouteTabs, type NavTabItem } from '../components/route-tabs';
 import Footer from '../components/footer';
 import '../../styles/default.css';
+import Box from '@mui/material/Box';
 import Paper from '@mui/material/Paper';
 import NavBar from '../components/newsnav';
 import Card from '@mui/material/Card';
@@ -14,11 +15,11 @@ import CardActions from '@mui/material/CardActions';
 import Button from '@mui/material/Button';
 import Typography from '@mui/material/Typography';
 import Link from 'next/link';
+import { ArrowRight, ExternalLink } from 'lucide-react';
 
 const productTabs: NavTabItem[] = [
   { label: 'SaaS Solutions', href: '/products' },
   { label: 'Contextual Intelligence', href: '/news' },
-  { label: 'Weather APIs', href: '/products/weather' },
   { label: 'Agency Services', href: '/products/services' },
 ];
 
@@ -69,17 +70,46 @@ export default function NewsClient({ data }: NewsClientProps) {
         <div className="max-w-7xl mx-auto">
 
           <div className="maincontent">
-            <h1 className="max-w-m text-4xl font-semibold leading-10 tracking-wider text-black dark:text-cyan-800" style={{ textAlign: "left" }}>Products</h1>
+            <p className="eyebrow">Products</p>
+            <h1 className="max-w-m text-4xl font-semibold leading-10 tracking-wider text-black dark:text-cyan-800" style={{ textAlign: "left" }}>Contextual Intelligence</h1>
+            <Typography
+              variant="h6"
+              component="p"
+              sx={{ color: 'text.secondary', mb: 2, fontWeight: 400 }}
+            >
+              Best for developers, analysts, and businesses layering external market signals onto
+              internal metrics—powered by our REST News API alongside{' '}
+              <Link href="/products/weather">Weather APIs</Link> for demand context.
+            </Typography>
+
             <RouteTabs
               items={productTabs}
               value={1}
               ariaLabel="Products and services sections"
             />
+            <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 2, mb: 5 }}>
+              <Button
+                component={Link}
+                href="/pricing?tab=contextual-intelligence&plan=api-pro"
+                variant="contained"
+                endIcon={<ArrowRight size={16} />}
+                sx={{
+                  backgroundColor: '#0e7490',
+                  '&:hover': { backgroundColor: '#155e75' },
+                }}
+              >
+                View API Pricing
+              </Button>
+              <Button
+                component={Link}
+                href="/products/weather"
+                variant="outlined"
+                sx={{ borderColor: '#0e7490', color: '#0e7490' }}
+              >
+                Open Weather APIs
+              </Button>
+            </Box>
 
-            <h3 className="max-w-m text-2xl font-condensed-light leading-relaxed" style={{ marginBottom: '20px' }}>
-              A sample listing of news from around the world via our platform. (connected by a Rest API using API keys).
-
-            </h3>
             <NavBar />
 
             <Paper sx={{ width: '100%', padding: 2, backgroundColor: '#fafafa' }}>
@@ -115,8 +145,23 @@ export default function NewsClient({ data }: NewsClientProps) {
                           {newsItem.content || 'No content provided.'}
                         </Typography>
                       </CardContent>
-                      <CardActions>
-                        <Button size="small" onClick={() => newsItem.url && window.open(newsItem.url, '_blank')}>Read More</Button>
+                      <CardActions sx={{ px: 2, pb: 2 }}>
+                        {newsItem.url ? (
+                          <Button
+                            size="small"
+                            href={newsItem.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            endIcon={<ExternalLink size={14} />}
+                            sx={{ color: '#0e7490' }}
+                          >
+                            Read More
+                          </Button>
+                        ) : (
+                          <Button size="small" disabled>
+                            Read More
+                          </Button>
+                        )}
                       </CardActions>
                     </Card>
                   ))

@@ -16,9 +16,29 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SaaSy Solutions",
-  description: "Working for you, with you. SaaSy Solutions Team is here to help you succeed with your B2b needs. We are a team of experts in the field of IT, Sales and Marketing and we are here to help you achieve your goals. Whether you need help with IT, API, AI Development, content marketing, or any other aspect of marketing, we are here to help. Contact us today to learn more about how we can help you succeed.",
+  title: {
+    default: 'SaaSy Solutions',
+    template: '%s | SaaSy Solutions',
+  },
+  description:
+    'Plug-and-play SaaS financial analytics, Contextual Intelligence (News & Weather APIs), and RevOps agency services for growing teams.',
+  keywords: [
+    'SaaS analytics',
+    'GraphQL DataGrid',
+    'MRR and Churn',
+    'EBIT ratios',
+    'Contextual Intelligence API',
+    'Weather API',
+    'RevOps agency',
+  ],
+  openGraph: {
+    title: 'SaaSy Solutions',
+    description:
+      'Live financial dashboards, News & Weather API overlays, and hands-on RevOps & growth execution.',
+    type: 'website',
+  },
 };
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>

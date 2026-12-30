@@ -14,7 +14,6 @@ import { ArrowRight } from 'lucide-react';
 const productTabs: NavTabItem[] = [
   { label: 'SaaS Solutions', href: '/products' },
   { label: 'Contextual Intelligence', href: '/news' },
-  { label: 'Weather APIs', href: '/products/weather' },
   { label: 'Agency Services', href: '/products/services' },
 ];
 
@@ -26,19 +25,13 @@ export default function ProductsPage() {
       <article>
         <div className="max-w-7xl mx-auto">
           <div className="maincontent">
+            <p className="eyebrow">Products</p>
             <h1
               className="max-w-m text-4xl font-semibold leading-10 tracking-wider text-black dark:text-cyan-800"
               style={{ textAlign: 'left' }}
-            >
-              Products
+            >SaaS Solutions
+
             </h1>
-
-            <RouteTabs
-              items={productTabs}
-              value={0}
-              ariaLabel="Products and services sections"
-            />
-
             <Typography
               variant="h6"
               component="p"
@@ -48,6 +41,13 @@ export default function ProductsPage() {
               net profit margins, 6-month revenue, EBIT and Debt-to-Equity ratios, MRR/Churn, and
               GraphQL DataGrid access.
             </Typography>
+
+            <RouteTabs
+              items={productTabs}
+              value={0}
+              ariaLabel="Products and services sections"
+            />
+
 
             <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 2, mb: 4 }}>
               <Button

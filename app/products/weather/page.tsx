@@ -5,13 +5,15 @@ import Footer from '../../components/footer';
 import Link from 'next/link';
 import { useState, useEffect } from 'react';
 import { RouteTabs, type NavTabItem } from '../../components/route-tabs'
-
+import Typography from '@mui/material/Typography';
+import Button from '@mui/material/Button';
+import Box from '@mui/material/Box';
+import { ArrowRight } from 'lucide-react';
 import dynamic from "next/dynamic";
 
 const productTabs: NavTabItem[] = [
   { label: 'SaaS Solutions', href: '/products' },
   { label: 'Contextual Intelligence', href: '/news' },
-  { label: 'Weather APIs', href: '/products/weather' },
   { label: 'Agency Services', href: '/products/services' },
 ];
 
@@ -120,19 +122,62 @@ export default function WeatherProducts() {
       <article>
         <div className="max-w-7xl mx-auto px-4 py-10">
           <div className="maincontent">
-            <h1 className="max-w-m text-4xl font-semibold leading-10 tracking-tight text-black dark:text-cyan-800" style={{ textAlign: 'left' }}>
-              Products
+            <Typography
+              component="span"
+              sx={{
+                display: 'block',
+                fontSize: '0.75rem',
+                fontWeight: 700,
+                letterSpacing: '0.12em',
+                textTransform: 'uppercase',
+                color: '#0e7490',
+                mb: 0.5,
+              }}
+            >
+              Products / Contextual Intelligence
+            </Typography>
+            <h1
+              className="max-w-m text-4xl font-semibold leading-10 tracking-wider text-black dark:text-cyan-800"
+              style={{ textAlign: 'left' }}
+            >
+              Weather APIs — Live Radar
             </h1>
+            <Typography
+              variant="h6"
+              component="p"
+              sx={{ color: 'text.secondary', mt: 2, mb: 3, fontWeight: 400 }}
+            >
+              Showing the local weather radar for Raleigh, NC using the weather.gov endpoint.
+            </Typography>
+
             <RouteTabs
               items={productTabs}
-              value={2}
+              value={1}
               ariaLabel="Products and services sections"
             />
 
-
-            <h3 className="max-w-m text-2xl font-condensed-light leading-relaxed" style={{ marginBottom: '20px' }}>
-              Showing the local 7-day forecast for Raleigh, NC using the weather.gov forecast endpoint.
-            </h3>
+            <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 2, mb: 3 }}>
+              <Button
+                component={Link}
+                href="/pricing?tab=contextual-intelligence&plan=api-pro"
+                variant="contained"
+                endIcon={<ArrowRight size={16} />}
+                sx={{
+                  backgroundColor: '#0e7490',
+                  '&:hover': { backgroundColor: '#155e75' },
+                }}
+              >
+                View API Pricing
+              </Button>
+              <Button
+                component={Link}
+                href="/news"
+                variant="outlined"
+                sx={{ borderColor: '#0e7490', color: '#0e7490' }}
+              >
+                Browse News Feed
+              </Button>
+            </Box>
 
             {/* Live Radar Section */}
             {timestamp && (

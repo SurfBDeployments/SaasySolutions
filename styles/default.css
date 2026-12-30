@@ -1037,6 +1037,11 @@ label {
 
 }
 
+.eyebrow {
+  color: #0e7490;
+  text-transform: uppercase;
+  font-size: .875rem;
+}
 
 button:focus {
   display: flex;
