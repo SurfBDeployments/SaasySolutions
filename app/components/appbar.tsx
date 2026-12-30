@@ -29,8 +29,8 @@ const pages = [
 ];
 
 const productCategories = [
-  { name: 'Data Visualizations', href: '/products' },
-  { name: 'News', href: '/news' },
+  { name: 'Saas Solutions', href: '/products' },
+  { name: 'Contextual Intelligence', href: '/news' },
   { name: 'Weather', href: '/products/weather' }
 ];
 

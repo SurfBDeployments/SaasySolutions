@@ -4,7 +4,14 @@ import ResponsiveAppBar from '../../../components/appbar';
 import Footer from '../../../components/footer';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
+import { RouteTabs, type NavTabItem } from '../../../components/route-tabs'
 
+const productTabs: NavTabItem[] = [
+  { label: 'SaaS Solutions', href: '/products' },
+  { label: 'Contextual Intelligence', href: '/news' },
+  { label: 'Weather APIs', href: '/products/weather' },
+  { label: 'Agency Services', href: '/products/services' },
+];
 
 type ForecastPeriod = {
   number: number;
@@ -32,6 +39,11 @@ type WeatherGovForecastResponse = {
     updated?: string;
   };
 };
+<RouteTabs
+  items={productTabs}
+  value={2}
+  ariaLabel="Products and services sections"
+/>
 
 const WEATHER_POINT_URL = 'https://api.weather.gov/points/35.7721,-78.6386';
 
@@ -119,17 +131,19 @@ export default function WeatherProductsPage() {
             <h1 className="max-w-m text-4xl font-semibold leading-10 tracking-wider text-black dark:text-cyan-800" style={{ textAlign: 'left' }}>
               Products
             </h1>
+            <RouteTabs
+              items={productTabs}
+              value={2}
+              ariaLabel="Products and services sections"
+            />
 
-            <h2 className="max-w-m text-4xl font-semibold leading-10 tracking-wider text-black dark:text-cyan-800" style={{ textAlign: 'left' }}>
-              <Link href="/products">Data Visualizations</Link> | <Link href="/news">News APIs</Link> | Weather APIs
-            </h2>
             <h3 className="max-w-m text-2xl font-condensed-light leading-relaxed">
               Showing the local 7-day forecast for Raleigh, NC using the weather.gov forecast endpoint.
             </h3>
 
-        <h3 className="text-lg font-bold text-white mb-3" style={{ textAlign: 'center' }}>
-          <div id="navbarNav">
-              <Link href="/products/weather" className="nav-link" style={{ marginRight: "15px" }}>Live Radar</Link>  7 Day Forecast</div>
+            <h3 className="text-lg font-bold text-white mb-3" style={{ textAlign: 'center' }}>
+              <div id="navbarNav">
+                <Link href="/products/weather" className="nav-link" style={{ marginRight: "15px" }}>Live Radar</Link>  7 Day Forecast</div>
             </h3>
             <div className="mb-8 rounded-2xl border border-slate-200 bg-slate-50 p-4 text-sm text-slate-600" style={{ padding: "10px" }}>
               <p className="font-semibold text-slate-800">Source: weather.gov</p>

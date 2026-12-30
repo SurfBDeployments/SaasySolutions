@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "../app/ui/globals.css";
 import StoreProvider from './StoreProvider';
-import SaaSyChatWidget from './components/chat2widget'
+import SaaSyChatWidget from "./components/chatwidget";
 
 
 const geistSans = Geist({

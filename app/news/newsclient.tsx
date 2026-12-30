@@ -2,6 +2,7 @@
 'use client';
 
 import ResponsiveAppBar from '../components/appbar';
+import { RouteTabs, type NavTabItem } from '../components/route-tabs';
 import Footer from '../components/footer';
 import '../../styles/default.css';
 import Paper from '@mui/material/Paper';
@@ -13,6 +14,13 @@ import CardActions from '@mui/material/CardActions';
 import Button from '@mui/material/Button';
 import Typography from '@mui/material/Typography';
 import Link from 'next/link';
+
+const productTabs: NavTabItem[] = [
+  { label: 'SaaS Solutions', href: '/products' },
+  { label: 'Contextual Intelligence', href: '/news' },
+  { label: 'Weather APIs', href: '/products/weather' },
+  { label: 'Agency Services', href: '/products/services' },
+];
 
 const cardStyles = {
   display: 'grid',
@@ -62,8 +70,11 @@ export default function NewsClient({ data }: NewsClientProps) {
 
           <div className="maincontent">
             <h1 className="max-w-m text-4xl font-semibold leading-10 tracking-wider text-black dark:text-cyan-800" style={{ textAlign: "left" }}>Products</h1>
-         <h2 className="max-w-m text-4xl font-semibold leading-10 tracking-wider text-black dark:text-cyan-800" style={{ textAlign: "left" }}><Link href="/products">Data Visualizations</Link> | News APIs | <Link href="/products/weather">Weather APIs</Link></h2>
-
+            <RouteTabs
+              items={productTabs}
+              value={1}
+              ariaLabel="Products and services sections"
+            />
 
             <h3 className="max-w-m text-2xl font-condensed-light leading-relaxed" style={{ marginBottom: '20px' }}>
               A sample listing of news from around the world via our platform. (connected by a Rest API using API keys).

@@ -4,8 +4,16 @@ import ResponsiveAppBar from '../../components/appbar';
 import Footer from '../../components/footer';
 import Link from 'next/link';
 import { useState, useEffect } from 'react';
+import { RouteTabs, type NavTabItem } from '../../components/route-tabs'
 
 import dynamic from "next/dynamic";
+
+const productTabs: NavTabItem[] = [
+  { label: 'SaaS Solutions', href: '/products' },
+  { label: 'Contextual Intelligence', href: '/news' },
+  { label: 'Weather APIs', href: '/products/weather' },
+  { label: 'Agency Services', href: '/products/services' },
+];
 
 
 // Dynamically import radar map (SSR disabled)
@@ -115,22 +123,25 @@ export default function WeatherProducts() {
             <h1 className="max-w-m text-4xl font-semibold leading-10 tracking-tight text-black dark:text-cyan-800" style={{ textAlign: 'left' }}>
               Products
             </h1>
+            <RouteTabs
+              items={productTabs}
+              value={2}
+              ariaLabel="Products and services sections"
+            />
 
-            <h2 className="max-w-m text-4xl font-semibold leading-10 tracking-tight text-black dark:text-cyan-800" style={{ textAlign: 'left' }}>
-              <Link href="/products">Data Visualizations</Link> | <Link href="/news">News APIs</Link> | Weather APIs
-            </h2>
+
             <h3 className="max-w-m text-2xl font-condensed-light leading-relaxed" style={{ marginBottom: '20px' }}>
               Showing the local 7-day forecast for Raleigh, NC using the weather.gov forecast endpoint.
             </h3>
 
- {/* Live Radar Section */}
+            {/* Live Radar Section */}
             {timestamp && (
               <section className="mt-12">
                 <h3 className="text-lg font-bold mb-3" style={{ textAlign: 'center' }}>
-                 <div id="navbarNav">
-                  Live Radar  <Link href="/products/weather/forecast" className="nav-link" style={{ marginLeft: "15px" }}>
-                   7 Day Forecast
-                  </Link></div>
+                  <div id="navbarNav">
+                    Live Radar  <Link href="/products/weather/forecast" className="nav-link" style={{ marginLeft: "15px" }}>
+                      7 Day Forecast
+                    </Link></div>
                 </h3>
                 <RadarMap />
               </section>
@@ -138,7 +149,7 @@ export default function WeatherProducts() {
             {/* Weather Grid */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10" style={{ marginTop: "20px" }}>
               {/* Main Temperature Card */}
-              <section className="md:col-span-2 bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 border border-indigo-900/50 p-8 rounded-md shadow-xl" style={{ padding: "15px" }}>
+              <section className="md:col-span-2 bg-linear-to-br from-slate-900 via-indigo-950 to-slate-900 border border-indigo-900/50 p-8 rounded-md shadow-xl" style={{ padding: "15px" }}>
                 <p className="text-sm text-emerald-400 font-mono">
                   📍 Station Active (UTC Offset:{" "}
                   {weather.location?.utc_offset_seconds}s)
