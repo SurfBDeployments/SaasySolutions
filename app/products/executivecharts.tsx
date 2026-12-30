@@ -40,8 +40,9 @@ const MasterDashboard = () => {
 
       {/* SIDE NAVIGATION */}
       <nav className={styles.sidebar}>
-        <h5 className={styles.sidebarTitle}>Welcome Brian</h5>
-        <h2 className={styles.sidebarHeading}>Executive View</h2>
+        <p className={styles.sidebarTitle}>Welcome Demo User</p>
+
+        <h3 className={styles.sidebarHeading}>Executive View</h3>
         <div
           onClick={() => setActiveTab('financials')}
           className={activeTab === 'financials' ? styles.navLinkActive : styles.navLink}
@@ -78,7 +79,7 @@ const MasterDashboard = () => {
       {/* MAIN CONTENT AREA */}
       <main className={styles.main}>
         <header className={styles.header}>
-          <h1 className={styles.heading}>{pageTitle}</h1>
+          <h2 className={styles.heading}>{pageTitle}</h2>
           <p className={styles.subheading}>Real-time Executive Reporting Dashboard</p>
         </header>
         {activeTab === 'countries' ? (

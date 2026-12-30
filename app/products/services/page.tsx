@@ -64,7 +64,7 @@ const agencyTiers: ServiceTier[] = [
   {
     name: 'Growth Partner',
     price: 'Custom',
-    cadence: 'From $3,500 / mo',
+    cadence: ', from $3,500 / mo',
     bestFor: 'Best for full-stack outbound sales, social media, and custom pipelines.',
     deliverables: [
       'Everything in RevOps Retainer',
@@ -250,7 +250,7 @@ export default function AgencyServicesPage() {
             </Grid>
 
             <Typography variant="h5" component="h3" sx={{ mb: 2, fontWeight: 600 }}>
-              How Your Team Delivers
+              How Our Team Delivers
             </Typography>
 
             <Grid container spacing={{ xs: 2, md: 3 }}>

@@ -135,12 +135,12 @@ const teamMembers: TeamMember[] = [
   },
   {
     image: '/guymodel-1.png',
-    title: 'Matt - Social Media Manager',
+    title: 'Matt - Growth Marketing Manager',
     name: 'Matt',
-    role: 'Social Media Manager',
+    role: 'Growth Marketing Manager',
     focus: 'Growth Partner & Outbound',
     description:
-      'Meet Matt, your Social Media Manager at SaaSy. Leads B2B LinkedIn thought leadership and brand campaigns on Growth Partner engagements.',
+      'Meet Matt, your Growth Marketing Manager at SaaSy. Leads B2B LinkedIn thought leadership and brand campaigns on Growth Partner engagements.',
     pricingHref: '/pricing?tab=agency-services&plan=growth-partner',
   },
   {
@@ -360,7 +360,7 @@ export default function Home() {
                 <Users size={22} color="#0e7490" style={{ flexShrink: 0, marginTop: 2 }} />
                 <Box>
                   <Typography variant="subtitle1" sx={{ fontWeight: 600 }}>
-                    Did not get your question answered in chat?
+                    Didn't get your question answered in chat?
                   </Typography>
                   <Typography variant="body2" sx={{ color: 'text.secondary' }}>
                     Browse the team directory below to find a representative for tier scoping,

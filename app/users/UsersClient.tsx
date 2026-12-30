@@ -5,6 +5,7 @@ import Footer from '../components/footer';
 import '../../styles/default.css';
 import { DataGrid, GridColDef } from '@mui/x-data-grid';
 import Paper from '@mui/material/Paper';
+import Typography from '@mui/material/Typography';
 
 const columns: GridColDef[] = [
   { field: 'id', headerName: 'ID', width: 70, headerClassName: 'bold-header' },
@@ -40,15 +41,21 @@ interface UsersClientProps {
 export default function UsersClient({ data }: UsersClientProps) {
   return (
     <>
-  
+
       <article>
-            <ResponsiveAppBar />
+        <ResponsiveAppBar />
         <div className="max-w-7xl mx-auto">
           <div className="maincontent">
             <h1 className="max-w-m text-4xl font-semibold">List of Happy Customers</h1>
-            <h3 className="max-w-m text-2xl font-condensed-light leading-relaxed" style={{ marginBottom: '20px' }}>
+            <Typography
+              variant="h6"
+              component="p"
+              sx={{ color: 'text.secondary', mb: 2, fontWeight: 400 }}
+            >
               A sample listing of customers around the world via our platform. (connected by a Rest API).
-            </h3>
+
+            </Typography>
+
 
             <Paper sx={{ width: '100%', height: '600', padding: 2 }}>
               <DataGrid

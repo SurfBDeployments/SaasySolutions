@@ -32,9 +32,9 @@ const ContactForm = () => {
         <div id="contact-text">
           <h2>How can we Help?</h2>
           <p>We&apos;ll get back to you within 24 hours.</p>
-          <p><span style={{ fontWeight: 'bold' }}>Email:</span> SaaSy Solutions  at <a href="mailto:SaaSy@SaaSymktg.com">SaaSy@SaaSymktg.com</a>
+          <p><span style={{ fontWeight: 'bold' }}>Email:</span> SaaSy Solutions  at <a href="mailto:SaaSy@example.com">SaaSy@example.com</a>
           </p>
-          <p><strong>Phone:  <a href="tel:1-888-867-5309">1-888-867-5309</a></strong></p>
+          <p><strong>Phone:  <a href="tel:1-888-555-0100">1-888-555-0100</a></strong></p>
 
           <p><a href='/privacy'>Privacy</a></p>
         </div>
