@@ -129,7 +129,7 @@ export default function AgencyServicesPage() {
             <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 2, mb: 5 }}>
               <Button
                 component={Link}
-                href="/pricing"
+                href="/pricing?tab=agency-services&plan=api-pro"
                 variant="contained"
                 endIcon={<ArrowRight size={16} />}
                 sx={{
