@@ -1,6 +1,6 @@
 "use client"
 
-import { Suspense, useEffect, useState } from 'react';
+import { Suspense, useState } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
 import '../../styles/default.css';
 import ResponsiveAppBar from '../components/appbar';
@@ -193,34 +193,23 @@ function PricingContent() {
   const tabParam = searchParams.get('tab');
   const planParam = searchParams.get('plan');
 
-  const initialTabIndex = Math.max(
-    0,
-    pricingTabs.findIndex((t) => t.id === tabParam)
-  );
-
-  const [activeTab, setActiveTab] = useState(initialTabIndex);
+  const tabIndex = pricingTabs.findIndex((t) => t.id === tabParam);
+  const activeTab = tabIndex === -1 ? 0 : tabIndex;
   const [selectedPlanByTab, setSelectedPlanByTab] = useState<Record<string, string>>({
     saas: 'pro',
     'contextual-intelligence': 'api-pro',
     'agency-services': 'revops-retainer',
   });
 
-  useEffect(() => {
-    const tabIdx = pricingTabs.findIndex((t) => t.id === tabParam);
-    if (tabIdx !== -1) {
-      setActiveTab(tabIdx);
-      const tabObj = pricingTabs[tabIdx];
-      if (planParam && tabObj.plans.some((p) => p.id === planParam)) {
-        setSelectedPlanByTab((prev) => ({ ...prev, [tabObj.id]: planParam }));
-      }
-    }
-  }, [tabParam, planParam]);
-
   const currentTab = pricingTabs[activeTab];
-  const selectedPlanId = selectedPlanByTab[currentTab.id] ?? currentTab.defaultPlanId;
+  const urlPlanIsValid = Boolean(
+    planParam && currentTab.plans.some((plan) => plan.id === planParam)
+  );
+  const selectedPlanId = urlPlanIsValid
+    ? planParam!
+    : selectedPlanByTab[currentTab.id] ?? currentTab.defaultPlanId;
 
   const handleTabChange = (nextIndex: number) => {
-    setActiveTab(nextIndex);
     const nextTab = pricingTabs[nextIndex];
     const nextPlan = selectedPlanByTab[nextTab.id] ?? nextTab.defaultPlanId;
     router.replace(`/pricing?tab=${nextTab.id}&plan=${nextPlan}`, { scroll: false });
