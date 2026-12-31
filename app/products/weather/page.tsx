@@ -130,7 +130,7 @@ export default function WeatherProducts() {
                 fontWeight: 700,
                 letterSpacing: '0.12em',
                 textTransform: 'uppercase',
-                color: '#0e7490',
+                color: '#046531',
                 mb: 0.5,
               }}
             >
@@ -163,7 +163,7 @@ export default function WeatherProducts() {
                 variant="contained"
                 endIcon={<ArrowRight size={16} />}
                 sx={{
-                  backgroundColor: '#0e7490',
+                  backgroundColor: '#046531',
                   '&:hover': { backgroundColor: '#155e75' },
                 }}
               >
@@ -173,7 +173,7 @@ export default function WeatherProducts() {
                 component={Link}
                 href="/news"
                 variant="outlined"
-                sx={{ borderColor: '#0e7490', color: '#0e7490' }}
+                sx={{ borderColor: '#046531', color: '#046531' }}
               >
                 Browse News Feed
               </Button>

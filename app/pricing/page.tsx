@@ -239,8 +239,8 @@ function PricingContent() {
               variant="scrollable"
               scrollButtons="auto"
               sx={{
-                '& .MuiTabs-indicator': { backgroundColor: '#0e7490', height: 2.5 },
-                '& .MuiTab-root.Mui-selected': { color: '#0e7490', fontWeight: 600 },
+                '& .MuiTabs-indicator': { backgroundColor: '#046531', height: 2.5 },
+                '& .MuiTab-root.Mui-selected': { color: '#046531', fontWeight: 600 },
               }}
             >
               {pricingTabs.map((tab) => (
@@ -279,11 +279,11 @@ function PricingContent() {
                       height: '100%',
                       cursor: 'pointer',
                       transition: 'border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease',
-                      borderColor: isSelected ? '#0e7490' : 'divider',
+                      borderColor: isSelected ? '#046531' : 'divider',
                       borderWidth: isSelected ? 2 : 1,
                       backgroundColor: isSelected ? 'rgba(14, 116, 144, 0.04)' : 'background.paper',
-                      boxShadow: isSelected ? '0 0 0 1px #0e7490' : 'none',
-                      '&:hover': { borderColor: '#0e7490' },
+                      boxShadow: isSelected ? '0 0 0 1px #046531' : 'none',
+                      '&:hover': { borderColor: '#046531' },
                     }}
                   >
                     <CardContent sx={{ p: 3, display: 'flex', flexDirection: 'column', height: '100%' }}>
@@ -322,12 +322,12 @@ function PricingContent() {
                           mb: 2,
                           ...(isSelected
                             ? {
-                              backgroundColor: '#0e7490',
+                              backgroundColor: '#046531',
                               '&:hover': { backgroundColor: '#155e75' },
                             }
                             : {
-                              borderColor: '#0e7490',
-                              color: '#0e7490',
+                              borderColor: '#046531',
+                              color: '#046531',
                             }),
                         }}
                       >
@@ -348,7 +348,7 @@ function PricingContent() {
                             <Check
                               size={18}
                               aria-hidden="true"
-                              style={{ flexShrink: 0, color: '#0e7490', marginTop: 2 }}
+                              style={{ flexShrink: 0, color: '#046531', marginTop: 2 }}
                             />
                             <span>{feature}</span>
                           </li>

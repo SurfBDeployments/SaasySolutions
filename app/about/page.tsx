@@ -215,7 +215,7 @@ function TeamCard({ member }: { member: TeamMember }) {
           sx={{
             mb: 1.5,
             backgroundColor: 'rgba(14, 116, 144, 0.1)',
-            color: '#0e7490',
+            color: '#046531',
             fontWeight: 600,
           }}
         />
@@ -224,10 +224,10 @@ function TeamCard({ member }: { member: TeamMember }) {
         </Typography>
       </CardContent>
       <CardActions sx={{ px: 2, pb: 2, justifyContent: 'space-between' }}>
-        <Button component={Link} href={member.pricingHref} size="small" sx={{ color: '#0e7490' }}>
+        <Button component={Link} href={member.pricingHref} size="small" sx={{ color: '#046531' }}>
           View Tier
         </Button>
-        <Button component={Link} href="/contact" size="small" sx={{ color: '#0e7490' }}>
+        <Button component={Link} href="/contact" size="small" sx={{ color: '#046531' }}>
           Connect
         </Button>
       </CardActions>
@@ -279,7 +279,7 @@ export default function Home() {
                 fontWeight: 700,
                 letterSpacing: '0.12em',
                 textTransform: 'uppercase',
-                color: '#0e7490',
+                color: '#046531',
                 mb: 0.5,
               }}
             >
@@ -322,7 +322,7 @@ export default function Home() {
                           href={item.href}
                           size="small"
                           variant="outlined"
-                          sx={{ borderColor: '#0e7490', color: '#0e7490' }}
+                          sx={{ borderColor: '#046531', color: '#046531' }}
                         >
                           Explore
                         </Button>
@@ -331,7 +331,7 @@ export default function Home() {
                           href={item.pricingHref}
                           size="small"
                           endIcon={<ArrowRight size={14} />}
-                          sx={{ color: '#0e7490' }}
+                          sx={{ color: '#046531' }}
                         >
                           Pricing
                         </Button>
@@ -347,7 +347,7 @@ export default function Home() {
               sx={{
                 p: 3,
                 mb: 4,
-                borderColor: '#0e7490',
+                borderColor: '#046531',
                 backgroundColor: 'rgba(14, 116, 144, 0.04)',
                 display: 'flex',
                 flexWrap: 'wrap',
@@ -357,7 +357,7 @@ export default function Home() {
               }}
             >
               <Box sx={{ display: 'flex', alignItems: 'flex-start', gap: 1.5, maxWidth: 760 }}>
-                <Users size={22} color="#0e7490" style={{ flexShrink: 0, marginTop: 2 }} />
+                <Users size={22} color="#046531" style={{ flexShrink: 0, marginTop: 2 }} />
                 <Box>
                   <Typography variant="subtitle1" sx={{ fontWeight: 600 }}>
                     Didn&apos;t get your question answered in chat?
@@ -374,7 +374,7 @@ export default function Home() {
                 href="/pricing"
                 variant="contained"
                 sx={{
-                  backgroundColor: '#0e7490',
+                  backgroundColor: '#046531',
                   '&:hover': { backgroundColor: '#155e75' },
                 }}
               >
@@ -396,7 +396,7 @@ export default function Home() {
               <Button component={Link} href="/users" variant="outlined" size="small">
                 See the Happy Clients
               </Button>
-              <Button component={Link} href="/contact" variant="text" size="small" sx={{ color: '#0e7490' }}>
+              <Button component={Link} href="/contact" variant="text" size="small" sx={{ color: '#046531' }}>
                 Contact Us
               </Button>
             </Box>

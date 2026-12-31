@@ -56,7 +56,7 @@ export default function ProductsPage() {
                 variant="contained"
                 endIcon={<ArrowRight size={16} />}
                 sx={{
-                  backgroundColor: '#0e7490',
+                  backgroundColor: '#046531',
                   '&:hover': { backgroundColor: '#155e75' },
                 }}
               >
@@ -66,7 +66,7 @@ export default function ProductsPage() {
                 component={Link}
                 href="/pricing?tab=contextual-intelligence&plan=api-pro"
                 variant="outlined"
-                sx={{ borderColor: '#0e7490', color: '#0e7490' }}
+                sx={{ borderColor: '#046531', color: '#046531' }}
               >
                 Compare API Plans
               </Button>

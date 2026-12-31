@@ -91,7 +91,7 @@ export default function NewsOldClient({ data }: NewsClientProps) {
                 variant="contained"
                 endIcon={<ArrowRight size={16} />}
                 sx={{
-                  backgroundColor: '#0e7490',
+                  backgroundColor: '#046531',
                   '&:hover': { backgroundColor: '#155e75' },
                 }}
               >
@@ -101,7 +101,7 @@ export default function NewsOldClient({ data }: NewsClientProps) {
                 component={Link}
                 href="/products/weather"
                 variant="outlined"
-                sx={{ borderColor: '#0e7490', color: '#0e7490' }}
+                sx={{ borderColor: '#046531', color: '#046531' }}
               >
                 Open Weather APIs
               </Button>
@@ -109,7 +109,7 @@ export default function NewsOldClient({ data }: NewsClientProps) {
                 label="REST API • API-Key Auth"
                 size="small"
                 variant="outlined"
-                sx={{ borderColor: '#0e7490', color: '#0e7490' }}
+                sx={{ borderColor: '#046531', color: '#046531' }}
               />
             </Box>
 
@@ -171,7 +171,7 @@ export default function NewsOldClient({ data }: NewsClientProps) {
                             target="_blank"
                             rel="noopener noreferrer"
                             endIcon={<ExternalLink size={14} />}
-                            sx={{ color: '#0e7490' }}
+                            sx={{ color: '#046531' }}
                           >
                             Read More
                           </Button>

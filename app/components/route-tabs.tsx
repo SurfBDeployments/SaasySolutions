@@ -27,8 +27,8 @@ export function RouteTabs({ items, value, ariaLabel, onChange }: RouteTabsProps)
         variant="scrollable"
         scrollButtons="auto"
         sx={{
-          '& .MuiTabs-indicator': { backgroundColor: '#0e7490', height: 2.5 },
-          '& .MuiTab-root.Mui-selected': { color: '#0e7490', fontWeight: 600 },
+          '& .MuiTabs-indicator': { backgroundColor: '#046531', height: 2.5 },
+          '& .MuiTab-root.Mui-selected': { color: '#046531', fontWeight: 600 },
         }}
       >
         {items.map((item) => (

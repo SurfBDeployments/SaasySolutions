@@ -133,7 +133,7 @@ export default function AgencyServicesPage() {
                 variant="contained"
                 endIcon={<ArrowRight size={16} />}
                 sx={{
-                  backgroundColor: '#0e7490',
+                  backgroundColor: '#046531',
                   '&:hover': { backgroundColor: '#155e75' },
                 }}
               >
@@ -143,7 +143,7 @@ export default function AgencyServicesPage() {
                 component={Link}
                 href="/products"
                 variant="outlined"
-                sx={{ borderColor: '#0e7490', color: '#0e7490' }}
+                sx={{ borderColor: '#046531', color: '#046531' }}
               >
                 Explore Executive Dashboards
               </Button>
@@ -156,7 +156,7 @@ export default function AgencyServicesPage() {
                     variant="outlined"
                     sx={{
                       height: '100%',
-                      borderColor: tier.highlight ? '#0e7490' : 'divider',
+                      borderColor: tier.highlight ? '#046531' : 'divider',
                       borderWidth: tier.highlight ? 2 : 1,
                       backgroundColor: tier.highlight
                         ? 'rgba(14, 116, 144, 0.04)'
@@ -183,7 +183,7 @@ export default function AgencyServicesPage() {
                             label="Most Popular"
                             size="small"
                             sx={{
-                              backgroundColor: '#0e7490',
+                              backgroundColor: '#046531',
                               color: '#fff',
                               fontWeight: 600,
                             }}
@@ -217,7 +217,7 @@ export default function AgencyServicesPage() {
                             <Check
                               size={18}
                               aria-hidden="true"
-                              style={{ flexShrink: 0, color: '#0e7490', marginTop: 2 }}
+                              style={{ flexShrink: 0, color: '#046531', marginTop: 2 }}
                             />
                             <span>{item}</span>
                           </li>
@@ -232,12 +232,12 @@ export default function AgencyServicesPage() {
                         sx={
                           tier.highlight
                             ? {
-                              backgroundColor: '#0e7490',
+                              backgroundColor: '#046531',
                               '&:hover': { backgroundColor: '#155e75' },
                             }
                             : {
-                              borderColor: '#0e7490',
-                              color: '#0e7490',
+                              borderColor: '#046531',
+                              color: '#046531',
                             }
                         }
                       >
@@ -261,7 +261,7 @@ export default function AgencyServicesPage() {
                     <Card variant="outlined" sx={{ height: '100%' }}>
                       <CardContent sx={{ p: 3 }}>
                         <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5, mb: 1.5 }}>
-                          <Icon size={20} color="#0e7490" aria-hidden="true" />
+                          <Icon size={20} color="#046531" aria-hidden="true" />
                           <Typography variant="h6" component="h4">
                             {cap.role}
                           </Typography>

@@ -30,7 +30,7 @@ const ContactForm = () => {
     <>
       <div className="contactmaincontent">
         <div id="contact-text">
-          <h2>How can we Help?</h2>
+          <h2>How can we help?</h2>
           <p>We&apos;ll get back to you within 24 hours.</p>
           <p><span style={{ fontWeight: 'bold' }}>Email:</span> SaaSy Solutions  at <a href="mailto:SaaSy@example.com">SaaSy@example.com</a>
           </p>

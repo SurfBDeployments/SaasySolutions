@@ -92,7 +92,7 @@ function ContactCard({ item }: { item: ContactCardItem }) {
           sx={{
             mb: 1.5,
             backgroundColor: "rgba(14, 116, 144, 0.1)",
-            color: "#0e7490",
+            color: "#046531",
             fontWeight: 600,
           }}
         />
@@ -112,11 +112,11 @@ function ContactCard({ item }: { item: ContactCardItem }) {
           href={item.primaryHref}
           size="small"
           endIcon={<ArrowRight size={14} />}
-          sx={{ color: "#0e7490" }}
+          sx={{ color: "#046531" }}
         >
           {item.primaryLabel}
         </Button>
-        <Button component={Link} href={item.secondaryHref} size="small" sx={{ color: "#0e7490" }}>
+        <Button component={Link} href={item.secondaryHref} size="small" sx={{ color: "#046531" }}>
           {item.secondaryLabel}
         </Button>
       </CardActions>
@@ -153,27 +153,29 @@ export default function Home() {
                 fontWeight: 700,
                 letterSpacing: "0.12em",
                 textTransform: "uppercase",
-                color: "#0e7490",
+                color: "#046531",
                 mb: 0.5,
               }}
             >
               Company &amp; Support
             </Typography>
             <h1 className="max-w-m text-4xl font-semibold">Contact Us</h1>
-            <h3
-              className="max-w-m text-2xl font-condensed-light leading-relaxed"
-              style={{ marginBottom: "20px" }}
+            <Typography
+              variant="h6"
+              component="p"
+              sx={{ color: 'text.secondary', mt: 2, mb: 3, fontWeight: 400 }}
             >
               Did not get your question answered in chat? Connect with the SaaSy representatives
               aligned to our offerings, or send a note below and someone will follow up shortly.
-            </h3>
+            </Typography>
+
 
             <Paper
               variant="outlined"
               sx={{
                 p: 2.5,
                 mb: 3,
-                borderColor: "#0e7490",
+                borderColor: "#046531",
                 backgroundColor: "rgba(14, 116, 144, 0.04)",
                 display: "flex",
                 flexWrap: "wrap",
@@ -183,7 +185,7 @@ export default function Home() {
               }}
             >
               <Box sx={{ display: "flex", alignItems: "center", gap: 1.5 }}>
-                <Users size={20} color="#0e7490" />
+                <Users size={20} color="#046531" />
                 <Typography variant="body2" sx={{ color: "text.secondary" }}>
                   Want individual bios first? View the full roster on{" "}
                   <Link href="/about">About SaaSy</Link> or check sample tiers on{" "}
@@ -195,7 +197,7 @@ export default function Home() {
                 href="/about"
                 size="small"
                 variant="outlined"
-                sx={{ borderColor: "#0e7490", color: "#0e7490" }}
+                sx={{ borderColor: "#046531", color: "#046531" }}
               >
                 Meet the Team
               </Button>

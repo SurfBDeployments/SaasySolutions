@@ -310,10 +310,10 @@ export default function Home() {
                     {pillar.description}
                   </p>
                   <div style={{ display: "flex", gap: "14px", flexWrap: "wrap" }}>
-                    <Link href={pillar.href} style={{ fontWeight: 600, color: "#0e7490" }}>
+                    <Link href={pillar.href} style={{ fontWeight: 600, color: "#046531" }}>
                       Explore →
                     </Link>
-                    <Link href={pillar.pricingHref} style={{ fontWeight: 600, color: "#0e7490" }}>
+                    <Link href={pillar.pricingHref} style={{ fontWeight: 600, color: "#046531" }}>
                       Pricing
                     </Link>
                   </div>
