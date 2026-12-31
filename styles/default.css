@@ -626,7 +626,6 @@ body {
 
 h3 {
   font-size: 1.125em;
-  font-weight: 600;
   margin-bottom: 10px;
   margin-top: 10px;
   color: #2f2f2f;
@@ -853,7 +852,7 @@ footer ul {
 footer img {
   align-items: center;
   text-align: center !important;
-  display: inline-block !important;
+  display: inline-block;
 }
 
 footer a:hover {
@@ -879,10 +878,9 @@ a:focus {
 
 footer ul li a:link {
   color: #1976d2;
-  font-size: 1em !important;
+  font-size: .8em !important;
   display: inline !important;
-  padding-right: 10px;
-  padding-left: 10px;
+
   font-weight: 600;
 }
 
@@ -895,6 +893,7 @@ footer ul li {
   font-size: 1em !important;
   display: inline !important;
   font-weight: 600;
+  margin-left: 10px !important;
 
 }
 
@@ -1428,7 +1427,6 @@ footer {
 }
 
 
-
 .footer-content {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1490,6 +1488,28 @@ footer {
 .py-4 {
   padding-top: 1em;
   padding-bottom: 1em;
+}
+
+.darkimage {
+  display: none !important;
+
+}
+
+.lightimage {
+  display: inline-block !important;
+
+}
+
+@media (prefers-color-scheme: dark) {
+  .darkimage {
+    display: inline-block !important;
+
+  }
+
+  .lightimage {
+    display: none !important;
+  }
+
 }
 
 /* Responsive Design */

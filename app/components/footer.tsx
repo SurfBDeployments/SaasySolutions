@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import React from 'react';
 import Image from 'next/image';
+import styles from './footer.module.css';
+
 
 interface FooterLink {
   id: number;
@@ -18,14 +20,25 @@ const legalitems: FooterLink[] = [
 const Footer = (): React.JSX.Element => {
   return (
     <footer>
-      <Image src="/socialicons.png"
-        alt="Social Media"
-        useMap="#Map"
+      <p>FOLLOW US</p>
+      <br />
 
+      {/* Visible in light mode */}
+      <Image src="/socialicons_clear.png"
+        alt="Social Media Icons"
         width={135}
-        height={35}>
-  
-      </Image>
+        height={35}
+        className="lightimage"
+        priority
+      />
+
+      {/* Visible in dark mode */}
+      <Image src="/socialicons_dkclear.png"
+        alt="Social Media Icons"
+        width={135}
+        height={35}
+        className="darkimage"
+      />
 
       <map name="Map">
         <area shape="rect" coords="5,5,43,29" href="https://www.instagram.com" target="_blank" alt="Instagram" rel="noopener noreferrer" />
@@ -45,7 +58,7 @@ const Footer = (): React.JSX.Element => {
           </li>
         ))}
       </ul>
-      <p className="text-sm text-gray-500 font-bold">&copy; 2026 SaaSy Solutions. All rights reserved.</p>
+      <span className="text-sm text-gray-500">&copy; 2026 SaaSy Solutions. All rights reserved.</span>
 
     </footer>
   );

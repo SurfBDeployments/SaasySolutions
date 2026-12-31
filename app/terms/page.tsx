@@ -6,7 +6,7 @@ import Footer from '../components/footer';
 
 export default function Home() {
 
- 
+
 
 
   return (
@@ -22,7 +22,7 @@ export default function Home() {
               You must read this document carefully.
               Our website is provided by:
               SaaSy Solutions</h3>
-            <p><strong>Contact email:</strong><code><a href="mailto:SaaSy@SaaSymktg.com">SaaSy@SaaSymktg.com</a></code></p>
+            <p><strong>Contact email:</strong><code> <a href="mailto:SaaSy@example.com">SaaSy@example.com</a></code></p>
             <p>This document was generated with the use of the <a href="https://www.iubenda.com/terms-and-conditions-generator" target="_blank" rel="noopener noreferrer">Terms of Use generator</a>.</p>
             <h2>What you should know at a glance</h2>
             <p>Please note that some provisions may only apply to certain categories of users. In particular, certain provisions may only apply to consumers or to those users that do not qualify as consumers. Such limitations are always explicitly mentioned within each affected clause. In the absence of any such mention, clauses apply to all users.</p>
